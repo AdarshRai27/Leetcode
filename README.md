@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/AdarshRai27/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0523-continuous-subarray-sum](https://github.com/AdarshRai27/Leetcode/tree/master/0523-continuous-subarray-sum) |
 | [0640-solve-the-equation](https://github.com/AdarshRai27/Leetcode/tree/master/0640-solve-the-equation) |
+| [0672-bulb-switcher-ii](https://github.com/AdarshRai27/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/AdarshRai27/Leetcode/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/AdarshRai27/Leetcode/tree/master/0877-stone-game) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/AdarshRai27/Leetcode/tree/master/1401-circle-and-rectangle-overlapping) |
@@ -164,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/AdarshRai27/Leetcode/tree/master/0078-subsets) |
 | [0089-gray-code](https://github.com/AdarshRai27/Leetcode/tree/master/0089-gray-code) |
 | [0136-single-number](https://github.com/AdarshRai27/Leetcode/tree/master/0136-single-number) |
+| [0672-bulb-switcher-ii](https://github.com/AdarshRai27/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1386-cinema-seat-allocation](https://github.com/AdarshRai27/Leetcode/tree/master/1386-cinema-seat-allocation) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/AdarshRai27/Leetcode/tree/master/3514-number-of-unique-xor-triplets-ii) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/AdarshRai27/Leetcode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
@@ -233,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0110-balanced-binary-tree](https://github.com/AdarshRai27/Leetcode/tree/master/0110-balanced-binary-tree) |
 | [0200-number-of-islands](https://github.com/AdarshRai27/Leetcode/tree/master/0200-number-of-islands) |
 | [0543-diameter-of-binary-tree](https://github.com/AdarshRai27/Leetcode/tree/master/0543-diameter-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/AdarshRai27/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1382-balance-a-binary-search-tree](https://github.com/AdarshRai27/Leetcode/tree/master/1382-balance-a-binary-search-tree) |
 ## Breadth-First Search
 |  |
@@ -242,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/AdarshRai27/Leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/AdarshRai27/Leetcode/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0200-number-of-islands](https://github.com/AdarshRai27/Leetcode/tree/master/0200-number-of-islands) |
+| [0672-bulb-switcher-ii](https://github.com/AdarshRai27/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/AdarshRai27/Leetcode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Binary Tree
 |  |
