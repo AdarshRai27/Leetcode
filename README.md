@@ -244,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0543-diameter-of-binary-tree](https://github.com/AdarshRai27/Leetcode/tree/master/0543-diameter-of-binary-tree) |
 | [0672-bulb-switcher-ii](https://github.com/AdarshRai27/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1382-balance-a-binary-search-tree](https://github.com/AdarshRai27/Leetcode/tree/master/1382-balance-a-binary-search-tree) |
+| [2685-count-the-number-of-complete-components](https://github.com/AdarshRai27/Leetcode/tree/master/2685-count-the-number-of-complete-components) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -253,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/AdarshRai27/Leetcode/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0200-number-of-islands](https://github.com/AdarshRai27/Leetcode/tree/master/0200-number-of-islands) |
 | [0672-bulb-switcher-ii](https://github.com/AdarshRai27/Leetcode/tree/master/0672-bulb-switcher-ii) |
+| [2685-count-the-number-of-complete-components](https://github.com/AdarshRai27/Leetcode/tree/master/2685-count-the-number-of-complete-components) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/AdarshRai27/Leetcode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Binary Tree
 |  |
@@ -365,6 +367,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/AdarshRai27/Leetcode/tree/master/0200-number-of-islands) |
+| [2685-count-the-number-of-complete-components](https://github.com/AdarshRai27/Leetcode/tree/master/2685-count-the-number-of-complete-components) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -373,4 +376,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1382-balance-a-binary-search-tree](https://github.com/AdarshRai27/Leetcode/tree/master/1382-balance-a-binary-search-tree) |
+## Graph Theory
+|  |
+| ------- |
+| [2685-count-the-number-of-complete-components](https://github.com/AdarshRai27/Leetcode/tree/master/2685-count-the-number-of-complete-components) |
 <!---LeetCode Topics End-->
